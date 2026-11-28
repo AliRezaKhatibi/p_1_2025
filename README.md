@@ -1,4 +1,25 @@
-# Using neural networks for data classification
-use neural network for make a model with use tensorflow
-In this project, unreal data (the data has two features) has been used, which is two types of data with zero and one labels, the frequency of one type of data is in the center and the other is spread, and the data has been categorized with neural networks and the number of different layers and neurons, and finally, the accuracy of the model has been increased by cleaning and removing noise.
-Code of thise work: [code.ipynb](https://github.com/AliRezaKhatibi/p_1_2025/blob/a3983dd544ef8d41e2a67f79dc0c04935ea61c8c/code.ipynb)
+# Neural networks for binary classification
+
+This educational TensorFlow notebook uses 240 synthetic two-dimensional samples from overlapping distributions (80 central class-1 samples and 160 broader class-0 samples). It compares three neural-network widths and a class-dependent training-data filter.
+
+## Run
+
+Install dependencies in a Python environment supported by TensorFlow:
+
+```bash
+python -m pip install tensorflow numpy matplotlib jupyter
+jupyter notebook
+```
+
+Open [code.ipynb](code.ipynb) and run the cells in order.
+
+## Evaluation protocol
+
+- A deterministic stratified 60/20/20 train/validation/test split is shared by every model.
+- Radius-based filtering is restricted to training examples; validation and test distributions remain unchanged.
+- The unfiltered and filtered 12×12 networks use the same architecture and seed.
+- Training, validation and held-out test scores are reported separately, including balanced accuracy to account for class imbalance.
+
+The filter deliberately removes ambiguous labeled points from the training set; increased training accuracy alone is not evidence of improved generalization. The notebook retains graphical decision-boundary demonstrations. Test scores are descriptive and must not be used to tune models.
+
+No particular accuracy improvement is guaranteed.
