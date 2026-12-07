@@ -1,8 +1,8 @@
-# Using neural networks for data classification
-use neural network for make a model with use tensorflow
-In this project, unreal data (the data has two features) has been used, which is two types of data with zero and one labels, the frequency of one type of data is in the center and the other is spread, and the data has been categorized with neural networks and the number of different layers and neurons, and compares several neural-network architectures and a training-only data-filtering experiment; generalization must be measured on the shared untouched holdout.
-Code of thise work: [code.ipynb](code.ipynb)
+# Neural network classification on synthetic data
 
+This TensorFlow experiment compares several feed-forward neural networks on a synthetic binary classification problem with two input features. One class is concentrated near the center, while the other is more dispersed. A separate experiment applies a radius-based filter to training samples only.
+
+[Open the original notebook](code.ipynb). The evaluation measures generalization on a shared unfiltered holdout; the filtered architecture also changes network width, so it is not a controlled comparison of filtering alone.
 
 ## Reproducible classifier evaluation
 The current `code.ipynb` uses one deterministic stratified split of the original 240 points (192 training / 48 holdout). All four architectures report training accuracy, unfiltered holdout accuracy, balanced accuracy and confusion matrices. The class-dependent radius filter is restricted to training data; original screenshots and HTML are historical illustrations, not current held-out metrics. The filtered 12×6 architecture differs from the other widths, so its score alone does not isolate a filtering effect.
